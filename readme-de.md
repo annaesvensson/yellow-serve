@@ -23,5 +23,3 @@ Webserver in der Befehlszeile starten, unterschiedliche URL:
 `php yellow.php serve http://localhost:8000/`  
 `php yellow.php serve http://localhost:8080/`  
 `php yellow.php serve http://localhost:8888/`  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

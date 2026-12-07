@@ -23,5 +23,3 @@ Starting web server at the command line, different URLs:
 `php yellow.php serve http://localhost:8000/`  
 `php yellow.php serve http://localhost:8080/`  
 `php yellow.php serve http://localhost:8888/`  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

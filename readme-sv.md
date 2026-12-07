@@ -23,5 +23,3 @@ Starta webbserver på kommandoraden, olika URL:
 `php yellow.php serve http://localhost:8000/`  
 `php yellow.php serve http://localhost:8080/`  
 `php yellow.php serve http://localhost:8888/`  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
