@@ -10,7 +10,7 @@ Inbyggd webbserver. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 ## Hur man startar en webbserver
 
-Du kan starta en webbserver på [kommandoraden](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-använder-kommandoraden).  Den inbyggda webbservern är praktisk för utvecklare och formgivare. Detta ger dig möjlighet att redigera din webbplats på din dator och ladda upp den till din webbserver senare. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php serve`, du kan valfritt ange en URL. Öppna en webbläsare och gå till URL:en som visas.
+Du kan starta en webbserver på [kommandoraden](https://github.com/annaesvensson/yellow-install/tree/main/readme-sv.md#hur-man-använder-kommandoraden).  Den inbyggda webbservern är praktisk för utvecklare och formgivare. Detta ger dig möjlighet att redigera din webbplats på din dator och ladda upp den till din webbserver senare. Öppna ett terminalfönster. Gå till installationsmappen där filen `yellow.php` finns. Skriv `php yellow.php serve`, du kan valfritt ange en URL. Öppna en webbläsare och gå till URL:en som visas.
 
 ## Exempel
 
